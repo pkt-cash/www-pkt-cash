@@ -66,7 +66,7 @@
         <h2 class="v-rewards__h2">Join the PKT community</h2>
         <h5 class="v-rewards__h5">Stay connected with the latest development in the PKT Ecosystem</h5>
         <div class="v-join_links">
-          <a class="c-common-button c-common-button__filled" href="https://discord.gg/pktcash" target="_blank"><span>Join Discord</span></a>
+          <a class="c-common-button c-common-button__filled" href="https://discord.gg/bjJutHm9CN" target="_blank"><span>Join Discord</span></a>
           <a class="c-common-button c-common-button__filled" href="https://t.me/pktcash" target="_blank"><span>Join Telegram</span></a>
         </div>
       </div>
