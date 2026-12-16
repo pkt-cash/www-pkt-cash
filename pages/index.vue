@@ -335,12 +335,12 @@ export default {
     }
   }
   .v-indexes-section {
-    padding-bottom::23vh;
+    padding-bottom: 23vh;
     @include for-width(-tablet) {
-      padding-bottom::10vh;
+      padding-bottom: 10vh;
     }
     @include for-width(-small-lg) {
-      padding-bottom::rem(70);
+      padding-bottom: rem(70);
     }
     & .container {
       @extend %df;
